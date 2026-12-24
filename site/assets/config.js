@@ -6,8 +6,8 @@
 window.SITE_CONFIG = {
   studentId: "D1561001",
   email:     "iamkylee@gmail.com",
-  github:    "https://github.com/iamkylee",
-  blog:      "https://maxwell4ever.blogspot.com/",
+  github:    "",
+  blog:      "",
   learningSpace: "https://iamkylee.github.io/learning-space/",
-  linkedin:  "https://www.linkedin.com/in/maxwell-k-y-lee-515b95256/"
+  linkedin:  ""
 };
