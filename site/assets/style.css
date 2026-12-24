@@ -167,3 +167,28 @@ h1 .name-zh { display: block; font-size: .55em; color: var(--muted); font-weight
 .pillars p { margin: 0; font-size: .9rem; color: var(--muted); }
 @media (max-width: 1000px) { .pillars { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 560px)  { .pillars { grid-template-columns: 1fr; } .direction { padding: 20px; } }
+
+/* ========== GenAI course ========== */
+.awards { display: flex; flex-wrap: wrap; gap: 8px; }
+.awards .tag { background: var(--accent-soft); color: var(--text); font-weight: 600; }
+.feature .cta { margin-top: 1rem; }
+.steps { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.step { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden; display: flex; flex-direction: column; }
+.step > img { width: 100%; border-bottom: 1px solid var(--line); }
+.step > div { padding: 18px 22px 20px; display: flex; flex-direction: column; flex: 1; }
+.step time { font-size: .85rem; font-weight: 600; color: var(--accent-2); }
+.step h4 { font-size: 1.08rem; margin: .2rem 0 .4rem; }
+.step p { font-size: .95rem; margin: 0 0 .7rem; }
+.step .learned { background: var(--accent-soft); border-radius: 10px; padding: 10px 14px; }
+.step .learned b { display: block; font-size: .8rem; color: var(--accent); }
+.step .step-links { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: auto 0 0; }
+.more { margin-top: 1.5rem; }
+@media (max-width: 760px) { .steps { grid-template-columns: 1fr; } }
+/* 導覽列多一個項目後，平板寬度也改用選單按鈕 */
+@media (max-width: 960px) {
+  .menu-btn { display: block; }
+  .nav { position: absolute; top: 60px; left: 0; right: 0; flex-direction: column; align-items: stretch; background: var(--surface); border-bottom: 1px solid var(--line); padding: 8px 16px 16px; display: none; box-shadow: var(--shadow); }
+  .nav.open { display: flex; }
+  .nav a { padding: 12px; }
+  .toggles { margin: 8px 0 0; }
+}

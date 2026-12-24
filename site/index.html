@@ -8,11 +8,11 @@
   <meta name="theme-color" content="#1d4ed8">
   <meta property="og:title" content="Kuan-Yin Lee 李冠穎 · Portfolio">
   <meta property="og:description" content="Ph.D. student in AI · former Chief Architect — self-evolving multi-agent LLM systems.">
-  <link rel="icon" href="assets/img/favicon.svg?v=0.2.9" type="image/svg+xml">
+  <link rel="icon" href="assets/img/favicon.svg?v=0.3.0" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Noto+Sans+TC:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css?v=0.2.9">
+  <link rel="stylesheet" href="assets/style.css?v=0.3.0">
   <script>
     /* 在繪製前套用主題/語言，避免閃爍 */
     (function () {
@@ -22,7 +22,7 @@
       } catch (e) {}
     })();
   </script>
-  <script src="assets/config.js?v=0.2.9"></script>
+  <script src="assets/config.js?v=0.3.0"></script>
 </head>
 <body>
   <a class="skip" href="#about">Skip to content</a>
@@ -30,7 +30,7 @@
   <header class="topbar">
     <div class="wrap bar">
       <a class="brand" href="#top" aria-label="Home">
-        <img src="assets/img/favicon.svg?v=0.2.9" alt="" width="28" height="28">
+        <img src="assets/img/favicon.svg?v=0.3.0" alt="" width="28" height="28">
         <span>K.Y. Lee</span>
       </a>
       <button class="menu-btn" aria-expanded="false" aria-controls="nav" aria-label="Open menu">
@@ -40,6 +40,7 @@
         <a href="#about"><span lang="en">About</span><span lang="zh">關於我</span></a>
         <a href="#experience"><span lang="en">Education &amp; Experience</span><span lang="zh">學經歷</span></a>
         <a href="#research"><span lang="en">Research &amp; Projects</span><span lang="zh">研究與專案</span></a>
+        <a href="#genai"><span lang="en">GenAI Course</span><span lang="zh">生成式 AI 課程</span></a>
         <a href="#contact"><span lang="en">Contact</span><span lang="zh">聯絡</span></a>
         <div class="toggles">
           <button id="langBtn" class="chip" aria-label="Switch language">中 / EN</button>
@@ -76,7 +77,7 @@
           </div>
         </div>
         <figure class="avatar">
-          <img src="assets/img/photo.jpg?v=0.2.9" alt="Portrait of Kuan-Yin Lee smiling, wearing glasses and a black jacket, giving a thumbs-up" width="298" height="452">
+          <img src="assets/img/photo.jpg?v=0.3.0" alt="Portrait of Kuan-Yin Lee smiling, wearing glasses and a black jacket, giving a thumbs-up" width="298" height="452">
         </figure>
       </div>
       <div class="wrap interests">
@@ -204,7 +205,7 @@
             <p><a class="link" href="https://ieeexplore.ieee.org/document/11181316/" target="_blank" rel="noopener">IEEE Xplore ↗</a></p>
           </div>
           <figure class="diagram">
-            <img src="assets/img/multi-agent.svg?v=0.2.9" alt="Diagram: an operator intent flows to a Chief Agent, which delegates to Inventory, Provisioning and Verification specialist agents that act on OSS systems." width="520" height="400">
+            <img src="assets/img/multi-agent.svg?v=0.3.0" alt="Diagram: an operator intent flows to a Chief Agent, which delegates to Inventory, Provisioning and Verification specialist agents that act on OSS systems." width="520" height="400">
             <figcaption><span lang="en">Hierarchical multi-agent flow (simplified, illustrative)</span><span lang="zh">階層式多代理人流程（簡化示意圖）</span></figcaption>
           </figure>
         </article>
@@ -246,8 +247,111 @@
       </div>
     </section>
 
-    <!-- ───────────── 4. CONTACT ───────────── -->
-    <section id="contact" class="section">
+    <!-- ───────────── 4. GENAI COURSE ───────────── -->
+    <section id="genai" class="section">
+      <div class="wrap">
+        <h2><span lang="en">Generative AI Course</span><span lang="zh">生成式 AI 課程</span></h2>
+        <p class="dir-lead"><span lang="en">My work and learning in the Generative AI course at Chang Gung University, Fall 2026: from a first website, through three workshops, to a working campus assistant.</span><span lang="zh">2026 年秋季長庚大學「生成式 AI」課程的作品與學習歷程：從第一個網站、三個工作坊，到一個能實際運作的校園助理。</span></p>
+
+        <article class="feature">
+          <div class="feature-text">
+            <p class="eyebrow"><span lang="en">Final project · Team03</span><span lang="zh">期末專案 · 第三組</span></p>
+            <h3>What's UP! 長庚大小事</h3>
+            <p class="sub"><span lang="en">A multilingual campus assistant on LINE</span><span lang="zh">LINE 上的多語校園助理</span></p>
+            <p class="awards"><span class="tag">🏆 <span lang="en">Best Practical Award</span><span lang="zh">最佳實作獎</span></span><span class="tag">🥈 <span lang="en">Popularity Award, 2nd place</span><span lang="zh">人氣獎第二名</span></span></p>
+            <p><span lang="en"><b>Problem.</b> Campus rules are spread over dozens of office websites, mostly in Chinese. International students miss deadlines, or keep asking the same people.</span><span lang="zh"><b>問題：</b>校園規定散落在數十個處室網站，而且多半只有中文。國際生容易錯過期限，或得一再請人幫忙。</span></p>
+            <p><span lang="en"><b>Solution.</b> Students ask in their own language and get an answer with its official source, usually in about 7 seconds. When the evidence is weak, the bot does not guess: research agents look further, a second model checks the draft, and staff decide the risky cases.</span><span lang="zh"><b>解法：</b>學生用母語提問，通常約 7 秒就能收到附官方來源的答案。依據不足時機器人不亂猜：由研究代理人繼續查證、另一個模型審核草稿，有風險的交給職員決定。</span></p>
+            <p><span lang="en"><b>My role.</b> Technical lead: workflow and system architecture, implementation, technical research, poster and slides. Built with my teammates Myron 黃婷琰 and Randy 吳笨.</span><span lang="zh"><b>我的角色：</b>技術負責人，負責流程與系統架構、實作、技術研究、海報與簡報。與組員黃婷琰、吳笨共同完成。</span></p>
+            <p><span lang="en"><b>Scale.</b> 107 official sources, 469 documents and 2,370 searchable passages (24 December 2026). A student prototype, not an official university service.</span><span lang="zh"><b>規模：</b>107 個官方來源、469 份文件、2,370 個可檢索段落（2026 年 12 月 24 日）。本專案為學生原型，非校方官方服務。</span></p>
+            <div class="cta">
+              <a class="btn primary" href="https://iamkylee.github.io/whatsup-cgu/showcase/#demos" target="_blank" rel="noopener"><span lang="en">Interactive demo</span><span lang="zh">互動展示</span></a>
+              <a class="btn" href="https://iamkylee.github.io/whatsup-cgu/poster/" target="_blank" rel="noopener"><span lang="en">Poster</span><span lang="zh">海報</span></a>
+              <a class="btn" href="https://github.com/iamkylee/whatsup-cgu" target="_blank" rel="noopener"><span lang="en">Source code</span><span lang="zh">原始碼</span></a>
+            </div>
+          </div>
+          <figure class="diagram">
+            <a href="https://iamkylee.github.io/whatsup-cgu/showcase/#demos" target="_blank" rel="noopener"><img src="assets/img/genai/showcase.jpg?v=0.3.0" alt="What's UP! demo: a student asks about sick leave in Vietnamese and gets a Vietnamese answer with the official source; the agents' steps are listed beside the chat." width="1200" height="900" loading="lazy"></a>
+            <figcaption><span lang="en">Demo level 1: a question in Vietnamese, step by step</span><span lang="zh">展示第 1 關：一個越南文問題的處理過程</span></figcaption>
+          </figure>
+        </article>
+
+        <h3 class="col-title"><span lang="en">My learning journey</span><span lang="zh">我的學習歷程</span></h3>
+        <ol class="steps">
+          <li class="step">
+            <img src="assets/img/genai/portfolio.jpg?v=0.3.0" alt="Screenshot of the first version of this portfolio website" width="720" height="450" loading="lazy">
+            <div>
+              <time>2026/09 – 10</time>
+              <h4><span lang="en">Homework 1 · Portfolio website</span><span lang="zh">作業一 · 個人網站</span></h4>
+              <p><span lang="en">I wrote a requirements file saying what could be public and what must stay private, then built this bilingual site with Claude and published it on GitHub Pages, which I had never used before.</span><span lang="zh">先寫一份需求文件，說明哪些能公開、哪些必須保密，再和 Claude 協作完成這個雙語網站，並發佈到第一次使用的 GitHub Pages。</span></p>
+              <p class="learned"><b><span lang="en">What I learned</span><span lang="zh">我學到的</span></b><span lang="en">A clear specification gives better results than a clever prompt. The AI can do most of the work, but I am responsible for the facts only I know.</span><span lang="zh">清楚的規格比巧妙的提示詞更有用。AI 可以完成大部分工作，但只有我知道的事實，要由我負責。</span></p>
+              <p class="step-links"><a class="link" href="https://github.com/iamkylee/hw1-portfolio/blob/main/deliverables/Reflection.md" target="_blank" rel="noopener"><span lang="en">Reflection</span><span lang="zh">心得</span> ↗</a> <a class="link" href="https://github.com/iamkylee/hw1-portfolio/blob/main/deliverables/AI_Interaction_Log.md" target="_blank" rel="noopener"><span lang="en">AI log</span><span lang="zh">AI 互動紀錄</span> ↗</a> <a class="link" href="https://github.com/iamkylee/hw1-portfolio/" target="_blank" rel="noopener"><span lang="en">Source code</span><span lang="zh">原始碼</span> ↗</a></p>
+            </div>
+          </li>
+          <li class="step">
+            <img src="assets/img/genai/kinmen.jpg?v=0.3.0" alt="Screenshot of the Kinmen bike tour page" width="720" height="450" loading="lazy">
+            <div>
+              <time>2026/11</time>
+              <h4><span lang="en">Workshop · Planning a trip with AI</span><span lang="zh">工作坊 · 用 AI 規劃旅行</span></h4>
+              <p><span lang="en">A 5-day bike tour of Kinmen: an interactive route map, a daily itinerary, a per-person budget calculator and a pre-trip booklet.</span><span lang="zh">金門單車環島 5 天 4 夜：互動路線地圖、每日行程、每人預算試算與行前手冊。</span></p>
+              <p class="learned"><b><span lang="en">What I learned</span><span lang="zh">我學到的</span></b><span lang="en">State the constraints first (time, fitness, wind, budget, safety). They turn a generic AI answer into a plan people can really use.</span><span lang="zh">先寫下限制條件（時間、體能、風勢、預算、安全），AI 的通用答案才會變成真的能用的計畫。</span></p>
+              <p class="step-links"><a class="link" href="https://iamkylee.github.io/learning-space/notes/kinmen-bike-tour.html" target="_blank" rel="noopener"><span lang="en">Open the plan</span><span lang="zh">看行程</span> ↗</a></p>
+            </div>
+          </li>
+          <li class="step">
+            <img src="assets/img/genai/mental.jpg?v=0.3.0" alt="Screenshot of the GenAI for mental health page" width="720" height="450" loading="lazy">
+            <div>
+              <time>2026/11</time>
+              <h4><span lang="en">Workshop · GenAI for mental health</span><span lang="zh">工作坊 · 生成式 AI 與心理健康</span></h4>
+              <p><span lang="en">A Discover-stage study of how people express, understand, connect and seek help in everyday life, based on more than 20 online sources, with a toolkit for field interviews.</span><span lang="zh">探索階段的研究：人們在日常中如何表達、理解、連結與求助。整理 20 多筆線上來源，並附田野訪談工具。</span></p>
+              <p class="learned"><b><span lang="en">What I learned</span><span lang="zh">我學到的</span></b><span lang="en">Label every claim as evidence, assumption or unknown. AI writes all three in the same confident tone, so people have to separate them.</span><span lang="zh">每一句話都標明是證據、假設還是未知。AI 會用同樣肯定的語氣寫出這三種內容，必須由人來分辨。</span></p>
+              <p class="step-links"><a class="link" href="https://iamkylee.github.io/learning-space/notes/genai-mental-health.html" target="_blank" rel="noopener"><span lang="en">Open the study</span><span lang="zh">看研究</span> ↗</a></p>
+            </div>
+          </li>
+          <li class="step">
+            <img src="assets/img/genai/design.jpg?v=0.3.0" alt="Screenshot of the design thinking handbook" width="720" height="450" loading="lazy">
+            <div>
+              <time>2026/11</time>
+              <h4><span lang="en">Workshop · Design thinking</span><span lang="zh">工作坊 · 設計思考</span></h4>
+              <p><span lang="en">A handbook that follows one fictional case, "Goodnight Station", through the Double Diamond: Discover, Define, Develop and Deliver.</span><span lang="zh">以虛構案例「晚安小站」走完雙鑽石四階段：探索、定義、發展、交付，整理成學習手冊。</span></p>
+              <p class="learned"><b><span lang="en">What I learned</span><span lang="zh">我學到的</span></b><span lang="en">Find the right problem before building the solution. "We want an AI chatbot" is a request, not yet a problem statement.</span><span lang="zh">先找對問題，再做解法。「我們想做一個 AI 聊天機器人」只是需求，還不是問題。</span></p>
+              <p class="step-links"><a class="link" href="https://iamkylee.github.io/learning-space/notes/design-thinking.html" target="_blank" rel="noopener"><span lang="en">Open the handbook</span><span lang="zh">看手冊</span> ↗</a></p>
+            </div>
+          </li>
+          <li class="step">
+            <img src="assets/img/genai/proposal.jpg?v=0.3.0" alt="Screenshot of the What's UP! project proposal" width="720" height="450" loading="lazy">
+            <div>
+              <time>2026/11</time>
+              <h4><span lang="en">Term project · Proposal and design</span><span lang="zh">期末專案 · 提案與設計</span></h4>
+              <p><span lang="en">Our team turned the workshop ideas into What's UP!: a proposal, a concept poster, an architecture guide and a first report draft.</span><span lang="zh">團隊把工作坊的想法變成 What's UP!：提案、概念海報、架構導覽與第一版報告草稿。</span></p>
+              <p class="learned"><b><span lang="en">What I learned</span><span lang="zh">我學到的</span></b><span lang="en">Decide early what the AI must not do. The bot refers a student in distress to counselling; it never plays the counsellor.</span><span lang="zh">及早決定 AI 不該做什麼。學生情緒低落時，機器人只負責轉介諮商，不扮演諮商師。</span></p>
+              <p class="step-links"><a class="link" href="https://iamkylee.github.io/learning-space/notes/cgu-campus-linebot.html" target="_blank" rel="noopener"><span lang="en">Proposal</span><span lang="zh">提案</span> ↗</a> <a class="link" href="https://iamkylee.github.io/learning-space/notes/calm-companion.html" target="_blank" rel="noopener"><span lang="en">Concept poster</span><span lang="zh">概念海報</span> ↗</a> <a class="link" href="https://iamkylee.github.io/learning-space/notes/whatsup-architecture.html" target="_blank" rel="noopener"><span lang="en">Architecture</span><span lang="zh">架構導覽</span> ↗</a> <a class="link" href="https://iamkylee.github.io/learning-space/notes/whatsup-report.html" target="_blank" rel="noopener"><span lang="en">Report draft</span><span lang="zh">報告草稿</span> ↗</a></p>
+            </div>
+          </li>
+          <li class="step">
+            <img src="assets/img/genai/poster.jpg?v=0.3.0" alt="Top part of the What's UP! final poster" width="720" height="450" loading="lazy">
+            <div>
+              <time>2026/12</time>
+              <h4><span lang="en">Term project · Build, test and present</span><span lang="zh">期末專案 · 實作、測試與發表</span></h4>
+              <p><span lang="en">We built the bot step by step, compared each change on a fixed set of real questions, and presented it at the final exhibition on 21 December.</span><span lang="zh">逐步實作機器人，用同一組真實問題比較每次改動，並在 12 月 21 日的期末成果展發表。</span></p>
+              <p class="learned"><b><span lang="en">What I learned</span><span lang="zh">我學到的</span></b><span lang="en">Measure before adding agents. In our test, agents in the live reply answered no more questions but raised the median time from 7.0 to 16.9 seconds, so we use them only when the fast path fails.</span><span lang="zh">加代理人之前先測量。實測中，讓代理人直接處理即時回覆並沒有答對更多題，中位時間卻從 7.0 秒增加到 16.9 秒，所以只在快速流程答不出來時才啟用。</span></p>
+              <p class="step-links"><a class="link" href="https://iamkylee.github.io/whatsup-cgu/poster/" target="_blank" rel="noopener"><span lang="en">Final poster</span><span lang="zh">期末海報</span> ↗</a> <a class="link" href="https://iamkylee.github.io/learning-space/notes/whatsup-future-work.html" target="_blank" rel="noopener"><span lang="en">Future work</span><span lang="zh">未來工作</span> ↗</a></p>
+            </div>
+          </li>
+        </ol>
+
+        <h3 class="col-title"><span lang="en">What I take with me</span><span lang="zh">我帶走的四件事</span></h3>
+        <ol class="pillars">
+            <li><span class="num">1</span><h4><span lang="en">Specify, then prompt</span><span lang="zh">先寫規格，再下提示</span></h4><p><span lang="en">Goals, limits and privacy rules written down first shaped the result more than any wording trick.</span><span lang="zh">先把目標、限制與隱私規則寫清楚，比任何提示詞技巧都更影響成果。</span></p></li>
+            <li><span class="num">2</span><h4><span lang="en">Ground the answer</span><span lang="zh">答案要有依據</span></h4><p><span lang="en">A fluent answer is not a correct one. Show the source, and say "not sure yet" when there is none.</span><span lang="zh">流暢不等於正確。答案要附來源；沒有依據時，就說「還不確定」。</span></p></li>
+            <li><span class="num">3</span><h4><span lang="en">Keep the guarantees in code</span><span lang="zh">保證寫在程式裡</span></h4><p><span lang="en">Rules that must never break belong in fixed program logic, not in a prompt the model may ignore.</span><span lang="zh">絕不能違反的規則要寫在固定的程式邏輯裡，不能只靠模型可能忽略的提示詞。</span></p></li>
+            <li><span class="num">4</span><h4><span lang="en">Keep people in the loop</span><span lang="zh">讓人留在迴路中</span></h4><p><span lang="en">AI screens first; people decide the risky cases. The same idea guides the safety part of my Ph.D. research.</span><span lang="zh">AI 先篩選，有風險的由人決定。這也是我博士研究中「安全」部分的核心想法。</span></p></li>
+        </ol>
+        <p class="more"><span lang="en">My interactive study notes on the maths and models behind generative AI, including the Transformer, are in the <a href="https://iamkylee.github.io/learning-space/" target="_blank" rel="noopener">Learning Space</a>.</span><span lang="zh">生成式 AI 背後的數學與模型（包含 Transformer），我整理成互動筆記，放在<a href="https://iamkylee.github.io/learning-space/" target="_blank" rel="noopener">學習空間</a>。</span></p>
+      </div>
+    </section>
+
+    <!-- ───────────── 5. CONTACT ───────────── -->
+    <section id="contact" class="section alt">
       <div class="wrap contact">
         <h2><span lang="en">Contact &amp; Links</span><span lang="zh">聯絡與連結</span></h2>
         <p><span lang="en">Open to research collaboration in multi-agent systems, autonomous networks and healthcare AI. My interactive AI study notes (linear algebra, probability, calculus, CNN, Transformer and more) are shared in the Learning Space.</span><span lang="zh">歡迎在多代理人系統、自治化網路與醫療 AI 領域交流合作。我整理的互動式 AI 學習筆記（線代、機率、微積分、CNN、Transformer 等）都分享在「學習空間」。</span></p>
@@ -273,6 +377,6 @@
     </div>
   </footer>
 
-  <script src="assets/main.js?v=0.2.9"></script>
+  <script src="assets/main.js?v=0.3.0"></script>
 </body>
 </html>
