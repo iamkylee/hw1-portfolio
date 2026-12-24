@@ -122,7 +122,9 @@ h1 .name-zh { display: block; font-size: .55em; color: var(--muted); font-weight
 
 /* ========== Contact ========== */
 .links { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
-.links a { display: flex; align-items: center; gap: 12px; padding: 14px 18px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); text-decoration: none; color: var(--text); font-weight: 600; word-break: break-all; }
+.links a { display: flex; align-items: center; gap: 12px; padding: 14px 18px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); text-decoration: none; color: var(--text); font-weight: 600; overflow-wrap: anywhere; height: 100%; }
+.two { line-height: 1.35; }
+.two small { display: block; font-size: .85rem; font-weight: 500; color: var(--muted); }
 .links a:hover { border-color: var(--accent); color: var(--accent); }
 .ico { display: inline-grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: var(--accent-soft); color: var(--accent); flex: none; font-size: .95rem; }
 .loc { color: var(--muted); }
